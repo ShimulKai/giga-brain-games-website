@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Block Dodge — Privacy Policy &amp; Terms of Service</title>
+  <meta name="description" content="Privacy Policy, Account Deletion instructions, and Terms of Service for Block Dodge by Giga Brain Games." />
+  <link rel="icon" type="image/png" href="assets/block-dodge-icon.png" />
+  <link rel="apple-touch-icon" href="assets/block-dodge-icon.png" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --text-muted: #555555;
+      --border: #e2e2ea;
+      --surface: #f7f7fb;
+      --primary: #4f46e5;
+      --primary-bg: #eef2ff;
+      --link: #4f46e5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111218;
+        --text: #e8e9f0;
+        --text-muted: #9da1b4;
+        --border: #282b3a;
+        --surface: #1b1d28;
+        --primary: #818cf8;
+        --primary-bg: #1f2242;
+        --link: #818cf8;
+      }
+    }
+
+    html, body {
+      overflow-x: hidden;
+      max-width: 100vw;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+      padding: 32px 16px 60px;
+    }
+
+    .container {
+      max-width: 780px;
+      width: 100%;
+      margin: 0 auto;
+      min-width: 0;
+    }
+
+    p, li, a, h1, h2 {
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+
+    /* Top Navigation */
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px 7px 10px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text);
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      user-select: none;
+    }
+
+    .back-link .back-arrow {
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+      color: var(--text-muted);
+    }
+
+    .back-link:hover {
+      background-color: var(--primary-bg);
+      border-color: var(--primary);
+      color: var(--primary);
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .back-link:hover .back-arrow {
+      transform: translateX(-3px);
+      color: var(--primary);
+    }
+
+    .back-link:active {
+      transform: scale(0.98);
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text) !important;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-btn:hover {
+      background-color: var(--primary-bg);
+      border-color: var(--primary);
+      color: var(--primary) !important;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* Header */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      font-size: clamp(1.35rem, 4.5vw, 2rem);
+      line-height: 1.22;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .app-meta {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    /* Tabs */
+    .tab-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+
+    .tab-btn {
+      background: none;
+      border: 1px solid transparent;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      background-color: var(--surface);
+    }
+
+    .tab-btn.active {
+      background-color: var(--primary-bg);
+      color: var(--primary);
+      border-color: var(--border);
+    }
+
+    /* Content Area */
+    .tab-pane {
+      display: none;
+    }
+
+    .tab-pane.active {
+      display: block;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 28px 0 12px;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      scroll-margin-top: 20px;
+    }
+
+    h2:first-of-type {
+      margin-top: 0;
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    ul, ol {
+      margin-bottom: 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background-color: var(--surface);
+      padding: 3px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      white-space: nowrap;
+      word-break: normal;
+      overflow-wrap: normal;
+    }
+
+    /* Table */
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 16px 0 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    table {
+      width: 100%;
+      min-width: 600px;
+      border-collapse: collapse;
+      margin: 0;
+      font-size: 0.9rem;
+      background-color: var(--bg);
+    }
+
+    th, td {
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+      line-height: 1.55;
+    }
+
+    th {
+      background-color: var(--surface);
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    th:first-child, td:first-child {
+      white-space: nowrap;
+      width: 220px;
+      min-width: 190px;
+    }
+
+    td code {
+      display: inline-block;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    /* Info Box */
+    .info-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--primary);
+      border-radius: 4px;
+      padding: 14px 16px;
+      margin: 18px 0;
+      font-size: 0.93rem;
+    }
+
+    .info-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 14px 44px;
+      }
+
+      header {
+        padding-bottom: 18px;
+        margin-bottom: 22px;
+      }
+
+      .tab-bar {
+        margin-bottom: 24px;
+      }
+
+      code {
+        white-space: normal;
+        word-break: break-word;
+      }
+
+      th:first-child, td:first-child {
+        white-space: normal;
+        width: auto;
+        min-width: 140px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Top Navigation -->
+    <div class="top-nav">
+      <a href="index.html" class="back-link" title="Return to Home">
+        <svg class="back-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m15 18-6-6 6-6"/>
+        </svg>
+        <span>Home</span>
+      </a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=thegeniuscoder100@gmail.com" target="_blank" rel="noopener noreferrer" class="nav-btn" title="Contact Us">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;">
+          <rect width="20" height="16" x="2" y="4" rx="2"/>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </svg>
+        <span>Contact</span>
+      </a>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 8px;">
+        <img src="assets/block-dodge-icon.png" alt="Block Dodge Game Icon" style="width: 52px; height: 52px; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+        <div>
+          <h1 style="margin-bottom: 2px;">Block Dodge</h1>
+          <div class="app-meta">
+            Effective Date: <strong>December 14, 2026</strong> &middot; Package: <code>com.gigabraingames.blockdodge</code>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <div class="tab-bar" role="tablist">
+      <button class="tab-btn active" id="btn-privacy" onclick="showTab('privacy')">Privacy Policy</button>
+      <button class="tab-btn" id="btn-terms" onclick="showTab('terms')">Terms of Service</button>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- PRIVACY POLICY                             -->
+    <!-- ========================================== -->
+    <div id="pane-privacy" class="tab-pane active">
+
+      <h2>1. Overview</h2>
+      <p>
+        <strong>Block Dodge</strong> (<code>com.gigabraingames.blockdodge</code>) is a free-to-play arcade game developed and published by <strong>Giga Brain Games</strong>. We built Block Dodge to respect your privacy and keep gameplay fair and uncluttered:
+      </p>
+      <ul>
+        <li><strong>Zero Ads &amp; Zero Tracking:</strong> Block Dodge contains no advertisements, no third-party ad networks, no Advertising ID (<code>AD_ID</code>) collection, and no third-party analytics or behavioral tracking SDKs.</li>
+        <li><strong>Zero In-App Purchases (IAP):</strong> Block Dodge has no real-money transactions or in-app purchases. All in-game coins, upgrades, and themes are earned strictly through gameplay, daily missions, login streaks, and achievements.</li>
+        <li><strong>Google OAuth Sign-In Only:</strong> Linking an account is optional and uses <strong>Sign in with Google (Google OAuth)</strong> via Android Credential Manager. There is no separate email/password registration.</li>
+        <li><strong>Full In-App Account Deletion:</strong> You can permanently delete your online account, leaderboard entries, and local game data directly inside the game at any time.</li>
+      </ul>
+
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>
+        Your game progress and preferences are saved locally in private app storage (<code>SharedPreferences</code>) on your Android device:
+      </p>
+      <ul>
+        <li><strong>Gameplay Progress &amp; Stats:</strong> High scores across difficulties (Easy, Normal, Hard), earned in-game coins, purchased upgrades, unlocked visual themes, daily mission progress, 7-day daily login streak, achievements, and lifetime run statistics.</li>
+        <li><strong>Game Settings:</strong> Sound effects, music, vibration, and ability button placement preferences.</li>
+        <li><strong>Player Profile &amp; Session Tokens:</strong> Your chosen leaderboard display name, Firebase authentication tokens (used to stay signed in), and — if you linked a Google account — your linked Google email address so the game can display your sign-in status.</li>
+      </ul>
+      <p>
+        Standard Android Auto Backup (<code>allowBackup</code>) is enabled so Android may back up local app preferences to your personal Google Drive if enabled in your device settings.
+      </p>
+
+      <h2>3. Online Leaderboards &amp; Google Sign-In</h2>
+      <p>
+        To power global all-time and weekly leaderboards (for Normal and Hard difficulties; Easy mode is local-only), Block Dodge communicates over encrypted HTTPS with <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong> (provided by Google LLC):
+      </p>
+      <ul>
+        <li><strong>Anonymous Session:</strong> When you record a score eligible for the online leaderboard, the game creates an anonymous Firebase user ID (<code>uid</code>) in the background and assigns a random display name (such as <code>NeonWolf89</code>), which you can rename at any time (2–14 alphanumeric characters).</li>
+        <li><strong>Optional Google Sign-In (Google OAuth):</strong> You may optionally sign in with Google to link your leaderboard identity so your display name and best scores follow you across devices. When you link a Google account, Firebase Authentication processes your Google ID token and associates your Google email address with your Firebase user ID. Your email address is <strong>never</strong> shown on public leaderboards.</li>
+        <li><strong>Public Leaderboard Data:</strong> When a score is uploaded to Normal or Hard all-time or weekly leaderboards, the following fields are stored in Cloud Firestore and visible to other players on the leaderboard:
+          <ul>
+            <li>Your chosen display name (<code>name</code>)</li>
+            <li>Your high score (<code>score</code>) and level reached (<code>level</code>)</li>
+            <li>The visual theme index used during that run (<code>th</code>)</li>
+            <li>A two-letter ISO country code (<code>cc</code>, e.g., <code>US</code>, <code>BD</code>) to display a country flag next to your entry — determined solely from your SIM/network country code or device region setting, <strong>never</strong> from GPS or precise location</li>
+            <li>Submission timestamp (<code>ts</code>)</li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="info-box">
+        <p>
+          <strong>No Selling or Third-Party Sharing:</strong> Giga Brain Games does not sell, rent, trade, or share your personal information with advertisers, data brokers, or marketing third parties. Data is processed solely by Google Firebase to authenticate your session and host leaderboards.
+        </p>
+      </div>
+
+      <h2>4. Device Permissions</h2>
+      <p>
+        Block Dodge requests only the minimum Android permissions needed for gameplay and online leaderboards:
+      </p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission / Capability</th>
+              <th>Purpose</th>
+              <th>Data Handling</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>INTERNET</code></td>
+              <td>Online leaderboards (Cloud Firestore), Firebase Authentication, optional Sign in with Google, and opening this Privacy Policy link.</td>
+              <td>Used strictly for leaderboard sync, authentication, and account deletion over encrypted HTTPS. Never used for ads or background tracking.</td>
+            </tr>
+            <tr>
+              <td><code>VIBRATE</code></td>
+              <td>Local haptic feedback for collisions, abilities, and UI interactions (can be toggled off in Options).</td>
+              <td>Controls the local vibration motor only. No data is collected or transmitted.</td>
+            </tr>
+            <tr>
+              <td><code>FLAG_KEEP_SCREEN_ON</code></td>
+              <td>Keeps your device screen awake while actively playing the game.</td>
+              <td>Applied only while the game window is active; released automatically when you pause or exit.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Block Dodge does <strong>not</strong> request location, camera, microphone, contacts, storage, phone state, or biometric/fingerprint permissions (biometric permissions bundled by Android Credential Manager are explicitly removed from the app manifest).
+      </p>
+
+      <h2 id="delete-account">5. Account &amp; Data Deletion</h2>
+      <p>
+        You are in full control of your account and game data at all times:
+      </p>
+      <ul>
+        <li><strong>Delete Account &amp; Data In-App (Immediate):</strong> Open Block Dodge and go to <strong>Options &rarr; Delete account &amp; data</strong>. Confirming deletion will immediately and permanently:
+          <ol style="margin-top: 6px; margin-bottom: 6px;">
+            <li>Delete all of your leaderboard entries across all-time and weekly boards in Cloud Firestore.</li>
+            <li>Delete your Firebase Authentication account (if linked to Google, you may be asked to re-authenticate with that Google account for security).</li>
+            <li>Wipe all local game progress, coins, upgrades, stats, and preferences on your device.</li>
+          </ol>
+        </li>
+        <li><strong>Sign Out of Google:</strong> From the Leaderboard screen, you can tap <strong>Sign out</strong> at any time to disconnect your Google account on that device and continue as a fresh anonymous player.</li>
+        <li><strong>Reset Local Stats:</strong> You can clear local run statistics from <strong>Options &rarr; Reset stats</strong>.</li>
+        <li><strong>Deletion Request by Email (If Uninstalled):</strong> If you have already uninstalled Block Dodge and want your Firebase account and leaderboard entries deleted, email <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=thegeniuscoder100@gmail.com" target="_blank" rel="noopener noreferrer">thegeniuscoder100@gmail.com</a> from your linked Google email address (or include your exact leaderboard display name), and we will process your deletion request promptly.</li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Block Dodge is a general-audience arcade game. We do not knowingly collect personal information from children under the age of 13 (or the applicable age of digital consent in your jurisdiction). Because optional Google Sign-In links an email address via Firebase Authentication, players under the applicable age should not link a Google account without parental consent. If you believe a child has linked an account without consent, please contact us so we can delete the account and all associated leaderboard data promptly.
+      </p>
+
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect game updates, new features, or legal and Google Play policy requirements. Any changes will be posted on this page with an updated "Effective Date".
+      </p>
+
+      <h2>8. Contact Information</h2>
+      <p>
+        If you have questions, feedback, or data/account deletion requests regarding Block Dodge, please contact us:
+      </p>
+      <div class="info-box">
+        <p><strong>Developer:</strong> Giga Brain Games</p>
+        <p><strong>Support Email:</strong> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=thegeniuscoder100@gmail.com" target="_blank" rel="noopener noreferrer">thegeniuscoder100@gmail.com</a></p>
+      </div>
+
+    </div>
+
+    <!-- ========================================== -->
+    <!-- TERMS OF SERVICE                           -->
+    <!-- ========================================== -->
+    <div id="pane-terms" class="tab-pane">
+
+      <h2>1. Agreement to Terms</h2>
+      <p>
+        By downloading, installing, or playing <strong>Block Dodge</strong>, provided by <strong>Giga Brain Games</strong> ("we", "us", or "our"), you agree to be bound by these Terms of Service. If you do not agree to these Terms, please do not download or play the game.
+      </p>
+
+      <h2>2. License Grant</h2>
+      <p>
+        Giga Brain Games grants you a personal, non-exclusive, non-transferable, revocable license to download, install, and play Block Dodge on your supported Android devices strictly for personal, non-commercial entertainment in accordance with these Terms.
+      </p>
+
+      <h2>3. Accounts, Display Names &amp; Fair Play</h2>
+      <ul>
+        <li><strong>Google Sign-In:</strong> Optional account linking uses Google Sign-In (Google OAuth). You are responsible for maintaining the security of your Google account.</li>
+        <li><strong>Display Names:</strong> You agree not to choose leaderboard display names that are offensive, hateful, impersonating others, or otherwise inappropriate.</li>
+        <li><strong>Fair Play &amp; Leaderboards:</strong> You agree not to cheat, exploit bugs, tamper with game memory or network requests, submit falsified scores, or use automated tools to manipulate the leaderboards. We reserve the right to remove tampered or abusive leaderboard entries or suspend offending accounts without notice.</li>
+      </ul>
+
+      <h2>4. Virtual Items &amp; Monetization</h2>
+      <p>
+        As of the effective date of these Terms, Block Dodge is completely free to play and includes no advertisements and no in-app purchases. All in-game coins, upgrades, and visual themes are earned strictly through gameplay, hold no real-world monetary value, and cannot be exchanged, sold, or transferred for real currency.
+      </p>
+
+      <h2>5. Intellectual Property</h2>
+      <p>
+        All game code, artwork, audio, visual themes, designs, and trademarks associated with Block Dodge are the property of Giga Brain Games and are protected by applicable intellectual property laws. You may not copy, modify, distribute, reverse engineer, decompile, or create derivative works from the game, except to the extent permitted by applicable law.
+      </p>
+
+      <h2>6. Third-Party Services</h2>
+      <p>
+        Block Dodge uses Google Sign-In, Firebase Authentication, and Cloud Firestore (provided by Google LLC) for optional account linking and online leaderboards. Your use of those services is also subject to Google's Terms of Service and Privacy Policy. We are not responsible for third-party service outages, network interruptions, or changes to Google's services.
+      </p>
+
+      <h2>7. Disclaimer of Warranties</h2>
+      <div class="info-box">
+        <p>
+          BLOCK DODGE IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR CONTINUOUS AVAILABILITY OF ONLINE LEADERBOARDS.
+        </p>
+      </div>
+
+      <h2>8. Limitation of Liability</h2>
+      <p>
+        TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, GIGA BRAIN GAMES SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOSS OF GAME PROGRESS, LEADERBOARD SCORES, OR DATA ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF THE GAME.
+      </p>
+
+      <h2>9. Termination</h2>
+      <p>
+        These Terms remain effective until terminated by either you or Giga Brain Games. You may terminate these Terms at any time by deleting your account in-app (<strong>Options &rarr; Delete account &amp; data</strong>) and uninstalling the game from your devices.
+      </p>
+
+      <h2>10. Governing Law</h2>
+      <p>
+        These Terms of Service and any disputes related thereto shall be governed by and construed in accordance with applicable laws, without regard to conflict of law principles.
+      </p>
+
+      <h2>11. Contact Information</h2>
+      <p>
+        For questions or notices regarding these Terms of Service, please contact:
+      </p>
+      <div class="info-box">
+        <p><strong>Developer:</strong> Giga Brain Games</p>
+        <p><strong>Email:</strong> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=thegeniuscoder100@gmail.com" target="_blank" rel="noopener noreferrer">thegeniuscoder100@gmail.com</a></p>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      &copy; 2026 Giga Brain Games. All rights reserved.
+    </footer>
+
+  </div>
+
+  <script>
+    function showTab(tabId, skipScroll) {
+      document.getElementById('btn-privacy').classList.toggle('active', tabId === 'privacy');
+      document.getElementById('btn-terms').classList.toggle('active', tabId === 'terms');
+      document.getElementById('pane-privacy').classList.toggle('active', tabId === 'privacy');
+      document.getElementById('pane-terms').classList.toggle('active', tabId === 'terms');
+      if (!skipScroll) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    // Handle hash on page load (#terms, #privacy, or #delete-account)
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash.replace('#', '');
+      if (hash === 'terms') {
+        showTab('terms');
+      } else if (hash === 'delete-account') {
+        showTab('privacy', true);
+        const target = document.getElementById('delete-account');
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      } else {
+        showTab('privacy', true);
+      }
+    });
+  </script>
+</body>
+</html>
